@@ -9,10 +9,10 @@ Want your attacks to pass through allies too? Use it together with [NoAllyAttack
 In `BepInEx/config/SeveredEnvy.NoAllyCollisions.cfg`:
 
 | Setting | Default | |
-|---|---|---|
+| --- | --- | --- |
 | `Players` | on | Players pass through each other. |
 | `Minions` | on | Drones, turrets and other minions pass through players and each other. |
 
 ## Multiplayer
 
-Each player needs the mod for their own character to pass through others. The host's copy handles AI allies such as drones and turrets. Players without it can still join; their own character just collides as normal.
+The host's copy makes drones, turrets and minions pass through everyone. Each player also needs the mod for their own character to pass through others. Players without it can still join; their own character just collides as normal.
