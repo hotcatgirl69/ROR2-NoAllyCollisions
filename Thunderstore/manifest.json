@@ -1,6 +1,6 @@
 {
   "name": "NoAllyCollisions",
-  "version_number": "1.0.0",
+  "version_number": "1.1.0",
   "website_url": "https://github.com/hotcatgirl69/ROR2-NoAllyCollisions",
   "description": "Allies no longer collide: players, drones, turrets and minions walk and fly through each other instead of bumping, pushing or standing on each other.",
   "dependencies": [

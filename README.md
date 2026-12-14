@@ -6,10 +6,11 @@ Want your attacks to pass through allies too? Use it together with [NoAllyAttack
 
 ## Configuration
 
-In `BepInEx/config/SeveredEnvy.NoAllyCollisions.cfg`:
+In `BepInEx/config/SeveredEnvy.NoAllyCollisions.cfg`, or in game with [Risk of Options](https://thunderstore.io/c/riskofrain2/p/Rune580/Risk_Of_Options/) if you have it installed. Changes apply immediately.
 
 | Setting | Default | |
 | --- | --- | --- |
+| `Enabled` | on | Turns the whole mod on or off. |
 | `Players` | on | Players pass through each other. |
 | `Minions` | on | Drones, turrets and other minions pass through players and each other. |
 
