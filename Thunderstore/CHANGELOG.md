@@ -1,3 +1,5 @@
+# Changelog
+
 ## 1.1.0
 
 - Added an `Enabled` setting to turn the whole mod on or off.
