@@ -18,7 +18,7 @@ namespace NoAllyCollisions
             ModSettingsManager.AddOption(new CheckBoxOption(Plugin.Players));
             ModSettingsManager.AddOption(new CheckBoxOption(Plugin.Minions));
             ModSettingsManager.SetModDescription(
-                "Allies pass through each other instead of colliding. Changes apply immediately.");
+                "Allies pass through each other instead of colliding.");
 
             // The Thunderstore icon sits one folder above the DLL in an r2modman install.
             string iconPath = Path.Combine(Path.GetDirectoryName(dllPath), "..", "icon.png");
